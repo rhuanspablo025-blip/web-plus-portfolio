@@ -1,6 +1,6 @@
 # Zynt Nexus — site e portfólio
 
-Site institucional estático da Zynt Nexus, com apresentação dos serviços, produtos, projetos e portfólios dos Rhuan e Tiago.
+Site institucional estático da Zynt Nexus, com apresentação dos serviços, produtos, projetos e atuação de Rhuan e Tiago.
 
 ## Páginas
 
@@ -15,7 +15,7 @@ Abra `index.html` no navegador ou sirva esta pasta com `python3 -m http.server 8
 
 ## Conteúdo a completar
 
-- Confirmar se a Zynt Nexus deseja acrescentar WhatsApp ou e-mail comercial aos links de Instagram já publicados.
+- Definir um canal oficial de contato da Zynt Nexus; até lá, o contato direciona ao Instagram pessoal de Rhuan.
 - Adicionar cases documentados, links autorizados, fotos dos sócios e resultados verificáveis.
 - Atualizar o estágio dos produtos conforme forem publicados.
 
