@@ -5,12 +5,12 @@
   const duration = 48;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const asset = file => 'assets/ident/' + file;
-  const seenKey = 'webplus-studio-film-2';
+  const seenKey = 'zynt-nexus-studio-film-1';
   const beats = [
     { start: 0, art: 0, label: 'Estúdio digital · Minas Gerais', title: 'Ideias em<br><em>movimento.</em>', description: '' },
     { start: 10, art: 1, label: 'Produto próprio', title: 'Atlas<em>Fit.</em>', description: 'Fichas de treino e acompanhamento de alunos para professores e academias.' },
-    { start: 21, art: 2, label: 'Ferramenta do estúdio', title: 'Comercial<br><em>Web Plus.</em>', description: 'Da primeira conversa ao acompanhamento de cada projeto.' },
-    { start: 32, art: 0, label: 'Sócios da Web Plus', title: 'Rhuan <em>&</em> Tiago', description: '', team: true },
+    { start: 21, art: 2, label: 'Ferramenta do estúdio', title: 'Comercial<br><em>Zynt Nexus.</em>', description: 'Da primeira conversa ao acompanhamento de cada projeto.' },
+    { start: 32, art: 0, label: 'Equipe do portfólio Zynt Nexus', title: 'Rhuan <em>&</em> Tiago', description: '', team: true },
     { start: 41, art: 0, label: '', title: '', description: 'Sites, automações e produtos digitais.', signature: true }
   ];
 
@@ -22,16 +22,16 @@
 
   const dialog = document.createElement('dialog');
   dialog.className = 'ident';
-  dialog.setAttribute('aria-label', 'Filme de apresentação da Web Plus');
+  dialog.setAttribute('aria-label', 'Filme de apresentação da Zynt Nexus');
   dialog.innerHTML = `
     <div class="ident-light" aria-hidden="true"></div>
     <canvas class="ident-rail" aria-hidden="true"></canvas>
     <div class="ident-grain" aria-hidden="true"></div>
-    <div class="ident-top"><img class="ident-logotype" src="${asset('wordmark.webp')}" alt="Web Plus"></div>
+    <div class="ident-top"><img class="ident-logotype" src="${asset('../zynt-wordmark.png')}" alt="Zynt Nexus"></div>
     <div class="ident-sculpture" aria-hidden="true">
-      <img src="${asset('signature.webp')}" alt="" width="720" height="720">
+      <img src="${asset('../zynt-symbol.png')}" alt="" width="720" height="720">
       <img data-still="${asset('atlas.webp')}" alt="" width="720" height="720">
-      <img data-still="${asset('commercial.webp')}" alt="" width="720" height="720">
+      <img data-still="${asset('../zynt-symbol.png')}" alt="" width="720" height="720">
       <video muted playsinline preload="none" disablepictureinpicture></video>
     </div>
     <div class="ident-type" aria-live="off"></div>
@@ -57,7 +57,7 @@
     const title = document.createElement('h2');
     title.className = 'ident-title';
     title.innerHTML = beat.signature
-      ? `<img class="ident-lockup" src="${asset('wordmark.webp')}" alt="Web Plus">`
+      ? `<img class="ident-lockup" src="${asset('../zynt-wordmark.png')}" alt="Zynt Nexus">`
       : beat.title;
     section.append(title);
     if (beat.team) {
@@ -222,8 +222,7 @@
     document.documentElement.classList.add('ident-open');
     resize();
     if(!reducedMotion.matches && !navigator.connection?.saveData) {
-      if(!video.hasAttribute('src')) video.src=asset('studio.mp4');
-      else if(video.readyState>=1) video.currentTime=0;
+      // The legacy film contains the former brand; keep the updated still sequence.
     }
     resume();
     try { sessionStorage.setItem(seenKey,'1'); } catch {}

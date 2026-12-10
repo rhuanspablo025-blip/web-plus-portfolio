@@ -2,7 +2,7 @@ html.ident-open { overflow: hidden; }
 .ident {
   --ink: #080e17;
   --cream: #f8f3e9;
-  --amber: #e9bc70;
+  --amber: #3987fa;
   position: fixed;
   inset: 0;
   width: 100%;
@@ -53,7 +53,7 @@ html.ident-open { overflow: hidden; }
 }
 .ident-label {
   display: block;
-  color: #dec18f;
+  color: #7ab1ff;
   font-weight: 600;
   font-size: clamp(.72rem, 1vw, .88rem);
   letter-spacing: .11em;
@@ -69,7 +69,7 @@ html.ident-open { overflow: hidden; }
 .ident-title em {
   font: italic 400 1.02em/.98 Georgia, 'Times New Roman', serif;
   letter-spacing: -.07em;
-  color: #eac685;
+  color: #7ab1ff;
 }
 .ident-caption p {
   color: #cbd2d7;

@@ -1,0 +1,9 @@
+:root{--night:#090d10;--deep:#11181e;--blue:#202c38;--ink:#101820;--gold:#3987fa;--gold-deep:#246cdb;--paper:#f8f9fb;--fog:#e9eef5;--line:#d7dee7;--muted:#596776}
+.brand{gap:9px;letter-spacing:normal}.brand-symbol{width:38px;height:38px;object-fit:contain;flex:none}.brand-wordmark{width:110px;height:52px;object-fit:contain;object-position:left center;flex:none}.footer .brand-wordmark{width:128px}
+.hero{background:radial-gradient(ellipse at 80% 38%,#1b3557 0%,transparent 43%),var(--night)}
+.brand-plate{background:#090d10}.brand-plate img{object-fit:contain}
+.stage-stamp{border-color:var(--gold);background:#0b131d}.stage-stamp strong{color:#fff}
+.rhuan-trajectory{background:#131d29}.bio-art{background:#183454}.bio-art.alt{background:#20354e}
+.header:after{background:linear-gradient(90deg,#246cdb,#73aeff)}
+.ident{--ink:#090d10;--cream:#fff;--amber:#3987fa}.ident::backdrop{background:#090d10}.ident-light{background:radial-gradient(ellipse at 75% 48%,#193356 0%,#102033 24%,transparent 61%),var(--ink)}.ident-label{color:#75aeff}.ident-logotype{width:122px;max-height:64px;object-fit:contain}.ident-sculpture{mix-blend-mode:normal}
+@media(max-width:760px){.brand-symbol{width:32px;height:32px}.brand-wordmark{width:92px;height:45px}}
