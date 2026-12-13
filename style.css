@@ -28,3 +28,12 @@
 .person-portrait.person-photo{min-height:300px;background:#11181c}
 .person-portrait.person-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%}
 @media(max-width:760px){.person-portrait.person-photo{min-height:260px}.bio-art.photo-art img{object-position:center 40%}}
+
+/* Navegação persistente: reduz a altura durante a leitura quando suportado. */
+.header{position:sticky;top:0;z-index:50;background:#061321f5;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+section[id],main[id]{scroll-margin-top:100px}
+@supports (animation-timeline:scroll()){
+  .header .nav{animation:portfolio-header-compact linear both;animation-timeline:scroll(root block);animation-range:0px 160px}
+  @keyframes portfolio-header-compact{from{height:94px}to{height:68px}}
+}
+@media(prefers-reduced-motion:reduce){.header .nav{animation:none}}
