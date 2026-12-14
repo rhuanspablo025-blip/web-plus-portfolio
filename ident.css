@@ -1,8 +1,8 @@
 html.ident-open { overflow: hidden; }
 .ident {
-  --ink: #080e17;
+  --ink: #110d0e;
   --cream: #f8f3e9;
-  --amber: #3987fa;
+  --amber: #df2637;
   position: fixed;
   inset: 0;
   width: 100%;
@@ -19,11 +19,11 @@ html.ident-open { overflow: hidden; }
   overflow: clip;
   font-family: 'DM Sans', Arial, sans-serif;
 }
-.ident::backdrop { background: #080e17; }
+.ident::backdrop { background: #110d0e; }
 .ident[open] { display: block; }
 .ident-light, .ident-grain, .ident-rail { position: absolute; inset: 0; pointer-events: none; }
 .ident-light {
-  background: radial-gradient(ellipse at 75% 48%, #283c52 0%, #172535 24%, transparent 61%),
+  background: radial-gradient(ellipse at 75% 48%, #463439 0%, #2b2023 24%, transparent 61%),
               radial-gradient(ellipse at 2% 98%, #28231e, transparent 55%), var(--ink);
 }
 .ident-grain {
@@ -53,7 +53,7 @@ html.ident-open { overflow: hidden; }
 }
 .ident-label {
   display: block;
-  color: #7ab1ff;
+  color: #ff8791;
   font-weight: 600;
   font-size: clamp(.72rem, 1vw, .88rem);
   letter-spacing: .11em;
@@ -69,7 +69,7 @@ html.ident-open { overflow: hidden; }
 .ident-title em {
   font: italic 400 1.02em/.98 Georgia, 'Times New Roman', serif;
   letter-spacing: -.07em;
-  color: #7ab1ff;
+  color: #ff8791;
 }
 .ident-caption p {
   color: #cbd2d7;
@@ -99,7 +99,7 @@ html.ident-open { overflow: hidden; }
 }
 .ident-controls button {
   flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #ffffff47;
-  background: #111c26; color: var(--cream); display: grid; place-items: center;
+  background: #20181a; color: var(--cream); display: grid; place-items: center;
 }
 .ident-controls button:hover { border-color: var(--amber); }
 .ident-icon { width: 10px; height: 12px; border-left: 3px solid; border-right: 3px solid; }

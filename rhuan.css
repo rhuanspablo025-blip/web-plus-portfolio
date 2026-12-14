@@ -1,5 +1,5 @@
 /* Individual profile: Rhuan Pablo */
-.rhuan-trajectory{background:#10273b;color:#fff}
+.rhuan-trajectory{background:#2c2024;color:#fff}
 .rhuan-trajectory .section-kicker{border-color:#ffffff38;color:#a7b9c6}
 .rhuan-trajectory .section-title-row>p{color:#b9cad3}
 .rhuan-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #ffffff38}
@@ -13,10 +13,10 @@
 .rhuan-expertise-grid article{background:#fff;padding:32px;min-height:260px;display:flex;flex-direction:column}
 .rhuan-expertise-grid article>span{color:var(--gold-deep)}
 .rhuan-expertise-grid h3{font-size:clamp(24px,2.4vw,34px);margin:auto 0 14px}
-.rhuan-expertise-grid p{font-size:15px;color:#596a74}
+.rhuan-expertise-grid p{font-size:15px;color:#775861}
 .rhuan-stack{margin-top:35px;display:flex;align-items:baseline;gap:35px;padding-top:22px;border-top:1px solid var(--line)}
 .rhuan-stack b{color:var(--gold-deep);flex:none}
-.rhuan-stack p{color:#52616d;font-size:15px}
+.rhuan-stack p{color:#6e525a;font-size:15px}
 .rhuan-projects .profile-card{min-height:315px}
 .rhuan-projects .profile-card h3{line-height:1.16}
 .rhuan-card-stack{display:block;color:#7a8790;margin-top:20px;letter-spacing:.02em}
