@@ -2,7 +2,7 @@ html.ident-open { overflow: hidden; }
 .ident {
   --ink: #110d0e;
   --cream: #f8f3e9;
-  --amber: #df2637;
+  --amber: #0866ff;
   position: fixed;
   inset: 0;
   width: 100%;
@@ -17,13 +17,13 @@ html.ident-open { overflow: hidden; }
   background: var(--ink);
   isolation: isolate;
   overflow: clip;
-  font-family: 'DM Sans', Arial, sans-serif;
+  font-family: var(--zx-font);
 }
 .ident::backdrop { background: #110d0e; }
 .ident[open] { display: block; }
 .ident-light, .ident-grain, .ident-rail { position: absolute; inset: 0; pointer-events: none; }
 .ident-light {
-  background: radial-gradient(ellipse at 75% 48%, #463439 0%, #2b2023 24%, transparent 61%),
+  background: radial-gradient(ellipse at 75% 48%, #2e394c 0%, #1c232f 24%, transparent 61%),
               radial-gradient(ellipse at 2% 98%, #28231e, transparent 55%), var(--ink);
 }
 .ident-grain {
@@ -53,14 +53,14 @@ html.ident-open { overflow: hidden; }
 }
 .ident-label {
   display: block;
-  color: #ff8791;
+  color: #4cc7ff;
   font-weight: 600;
   font-size: clamp(.72rem, 1vw, .88rem);
   letter-spacing: .11em;
   margin-bottom: 1.35rem;
 }
 .ident-title {
-  font: 500 clamp(3.6rem, 6.8vw, 7.5rem)/.98 Manrope, Arial, sans-serif;
+  font: 500 clamp(3.6rem, 6.8vw, 7.5rem)/.98 var(--zx-font);
   letter-spacing: -.077em;
   color: var(--cream);
   margin: 0;
@@ -69,7 +69,7 @@ html.ident-open { overflow: hidden; }
 .ident-title em {
   font: italic 400 1.02em/.98 Georgia, 'Times New Roman', serif;
   letter-spacing: -.07em;
-  color: #ff8791;
+  color: #4cc7ff;
 }
 .ident-caption p {
   color: #cbd2d7;
@@ -99,7 +99,7 @@ html.ident-open { overflow: hidden; }
 }
 .ident-controls button {
   flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #ffffff47;
-  background: #20181a; color: var(--cream); display: grid; place-items: center;
+  background: #151a23; color: var(--cream); display: grid; place-items: center;
 }
 .ident-controls button:hover { border-color: var(--amber); }
 .ident-icon { width: 10px; height: 12px; border-left: 3px solid; border-right: 3px solid; }
